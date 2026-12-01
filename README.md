@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.kesslernity.com/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=banner"><img src="assets/banner.png" width="840" alt="Kesslernity: free reference libraries for the agent platforms people are being asked to roll out. Microsoft 365 Copilot and Mistral Vibe, CC BY-SA 4.0."></a>
+  <a href="https://www.kesslernity.com/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=banner"><img src="assets/banner.png" width="840" alt="Kesslernity: free reference libraries for the agent platforms people are being asked to roll out. Microsoft 365 Copilot, Mistral Vibe and AWS Quick, CC BY-SA 4.0."></a>
 </p>
 
 <p align="center">
@@ -7,7 +7,9 @@
   &nbsp;&bull;&nbsp;
   <a href="#mistral-vibe"><strong>Mistral Vibe libraries</strong></a>
   &nbsp;&bull;&nbsp;
-  <a href="#both-runtimes"><strong>Both runtimes</strong></a>
+  <a href="#aws-quick"><strong>AWS Quick library</strong></a>
+  &nbsp;&bull;&nbsp;
+  <a href="#copilot-and-mistral-vibe-together"><strong>Copilot and Mistral Vibe together</strong></a>
   &nbsp;&bull;&nbsp;
   <a href="#the-rule-that-caps-all-of-it"><strong>The rule that caps all of it</strong></a>
   &nbsp;&bull;&nbsp;
@@ -22,8 +24,8 @@
 </p>
 
 <p align="center">
-  <img alt="Eleven free libraries" src="https://img.shields.io/badge/free%20libraries-11-0F172A?style=flat-square">
-  <img alt="Two vendors" src="https://img.shields.io/badge/vendors-Microsoft%20%C2%B7%20Mistral-2563EB?style=flat-square">
+  <img alt="Twelve free libraries" src="https://img.shields.io/badge/free%20libraries-12-0F172A?style=flat-square">
+  <img alt="Three vendors" src="https://img.shields.io/badge/vendors-Microsoft%20%C2%B7%20Mistral%20%C2%B7%20AWS-2563EB?style=flat-square">
   <img alt="Licence CC BY-SA 4.0" src="https://img.shields.io/badge/licence-CC%20BY--SA%204.0-64748B?style=flat-square">
   <a href="https://www.kesslernity.com/what-broke?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=badge"><img alt="What broke, dated, with fixes" src="https://img.shields.io/badge/what%20broke-dated%2C%20with%20fixes-D9772E?style=flat-square"></a>
 </p>
@@ -32,7 +34,7 @@
 
 I publish free reference libraries for the agent platforms people are being asked to roll out, and I write down what breaks.
 
-Two vendors are covered here, and the material is not a pitch for either. Where a claim comes from a vendor, the repository names the page and the date it was read.
+Three vendors are covered here, and the material is not a pitch for any of them. Where a claim comes from a vendor, the repository names the page and the date it was read.
 
 ## Microsoft 365 Copilot
 
@@ -56,11 +58,17 @@ Two vendors are covered here, and the material is not a pitch for either. Where 
 
 Alongside them, [**excom-office-vibe**](https://github.com/kesslernity/excom-office-vibe) is one free skill rather than a library: it turns committee documents into a decision-ready executive brief, and it drafts for a human rather than approving anything. Free to use commercially, not open source, and you cannot sell it on.
 
-## Both runtimes
+## AWS Quick
 
 | Repository | What it is | |
 |---|---|---|
-| [**agent-desks**](https://github.com/kesslernity/agent-desks) | Nine desks. Each one is a role, the skills it uses on either runtime, and a page naming what a person has to sign. The build fails on a pack that names a skill neither library has, or names nothing it refuses to decide | <img alt="" src="https://img.shields.io/github/stars/kesslernity/agent-desks?style=flat-square&label=&color=2563EB&logo=github&logoColor=white"> |
+| [**awesome-aws-quick-skills**](https://github.com/kesslernity/awesome-aws-quick-skills) | 130+ ready-made skills in 29 areas of work, as zip files to upload on the Skills tab of AWS Quick. The skills are new: two of them have been tried in AWS Quick so far | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-aws-quick-skills?style=flat-square&label=&color=0F766E&logo=github&logoColor=white"> |
+
+## Copilot and Mistral Vibe together
+
+| Repository | What it is | |
+|---|---|---|
+| [**agent-desks**](https://github.com/kesslernity/agent-desks) | Nine desks. Each one is a role, the skills it uses on Copilot or on Mistral Vibe, and a page naming what a person has to sign. The build fails on a pack that names a skill missing from the Copilot skills library or the Mistral Vibe one, or names nothing it refuses to decide | <img alt="" src="https://img.shields.io/github/stars/kesslernity/agent-desks?style=flat-square&label=&color=2563EB&logo=github&logoColor=white"> |
 
 ## The rule that caps all of it
 
@@ -72,4 +80,4 @@ Alongside them, [**excom-office-vibe**](https://github.com/kesslernity/excom-off
 
 Before I publish a listing I have three models from different labs attack it, and I make the call. They do not catch everything. What got through is written up rather than quietly edited, dated, with the fix: **[kesslernity.com/what-broke](https://www.kesslernity.com/what-broke?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=fail_line)**.
 
-<sub>Ten of the eleven libraries above are CC BY-SA 4.0; awesome-copilot-cowork-bots is MIT. ExCom Office is free under a source-available licence that forbids resale. Not affiliated with, or endorsed by, Microsoft or Mistral AI.</sub>
+<sub>Eleven of the twelve libraries above are CC BY-SA 4.0; awesome-copilot-cowork-bots is MIT. ExCom Office is free under a source-available licence that forbids resale. Not affiliated with, or endorsed by, Microsoft, Mistral AI or Amazon Web Services.</sub>
