@@ -24,6 +24,15 @@
 </p>
 
 <p align="center">
+  <strong>Rolling one of these out?</strong>
+  <a href="https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=kit_copilot">Microsoft 365 Copilot Deployment Kit</a> ($97)
+  &nbsp;&bull;&nbsp;
+  <a href="https://store.kesslernity.com/l/aws-quick-deployment-kit?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=kit_aws">AWS Quick Deployment Kit</a> ($97)
+  &nbsp;&bull;&nbsp;
+  <a href="https://store.kesslernity.com/l/nusvz/WHENNOT26?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=when_not">When Not to Use AI</a> (any vendor, Mistral included)
+</p>
+
+<p align="center">
   <img alt="Twelve free libraries" src="https://img.shields.io/badge/free%20libraries-12-0F172A?style=flat-square">
   <img alt="Three vendors" src="https://img.shields.io/badge/vendors-Microsoft%20%C2%B7%20Mistral%20%C2%B7%20AWS-2563EB?style=flat-square">
   <img alt="Licence CC BY-SA 4.0" src="https://img.shields.io/badge/licence-CC%20BY--SA%204.0-64748B?style=flat-square">
