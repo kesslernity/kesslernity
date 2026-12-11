@@ -9,7 +9,7 @@
   &nbsp;&bull;&nbsp;
   <a href="#aws-quick"><strong>AWS Quick library</strong></a>
   &nbsp;&bull;&nbsp;
-  <a href="#copilot-and-mistral-vibe-together"><strong>Copilot and Mistral Vibe together</strong></a>
+  <a href="#across-vendors"><strong>Copilot and Mistral Vibe together</strong></a>
   &nbsp;&bull;&nbsp;
   <a href="#the-rule-that-caps-all-of-it"><strong>The rule that caps all of it</strong></a>
   &nbsp;&bull;&nbsp;
@@ -49,7 +49,7 @@ Three vendors are covered here, and the material is not a pitch for any of them.
 
 | Repository | What it is | |
 |---|---|---|
-| [**awesome-microsoft-copilot-prompts**](https://github.com/kesslernity/awesome-microsoft-copilot-prompts) | 500+ prompts, pasteable straight into Copilot Chat, Outlook, Teams or Word | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-microsoft-copilot-prompts?style=flat-square&label=&color=0F172A&logo=github&logoColor=white"> |
+| [**awesome-microsoft-copilot-prompts**](https://github.com/kesslernity/awesome-microsoft-copilot-prompts) | 601 prompts, pasteable straight into Copilot Chat, Outlook, Teams or Word | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-microsoft-copilot-prompts?style=flat-square&label=&color=0F172A&logo=github&logoColor=white"> |
 | [**awesome-copilot-studio-agents**](https://github.com/kesslernity/awesome-copilot-studio-agents) | 103 declarative agents across 17 domains, for Copilot Studio | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-copilot-studio-agents?style=flat-square&label=&color=0F172A&logo=github&logoColor=white"> |
 | [**awesome-copilot-chat-agents**](https://github.com/kesslernity/awesome-copilot-chat-agents) | 82 agents for Copilot Chat, no premium licence required | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-copilot-chat-agents?style=flat-square&label=&color=0F172A&logo=github&logoColor=white"> |
 | [**awesome-copilot-agent-skills**](https://github.com/kesslernity/awesome-copilot-agent-skills) | 137 custom skills across 29 disciplines for Agent Builder, a Microsoft preview limited to Frontier tenants | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-copilot-agent-skills?style=flat-square&label=&color=0F172A&logo=github&logoColor=white"> |
@@ -62,7 +62,7 @@ Three vendors are covered here, and the material is not a pitch for any of them.
 | Repository | What it is | |
 |---|---|---|
 | [**awesome-mistral-vibe-skills**](https://github.com/kesslernity/awesome-mistral-vibe-skills) | 137 Agent Skills in the format the Vibe CLI reads | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-mistral-vibe-skills?style=flat-square&label=&color=D9772E&logo=github&logoColor=white"> |
-| [**awesome-mistral-vibe-agents**](https://github.com/kesslernity/awesome-mistral-vibe-agents) | 17 agent profiles, all passing a checker that ships in the repo and reproduces the two calls inside Vibe's loader | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-mistral-vibe-agents?style=flat-square&label=&color=D9772E&logo=github&logoColor=white"> |
+| [**awesome-mistral-vibe-agents**](https://github.com/kesslernity/awesome-mistral-vibe-agents) | 17 agent profiles for Vibe CLI 2.5.0, with a checker that reproduces Vibe's loader. Being updated for Vibe CLI 3 | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-mistral-vibe-agents?style=flat-square&label=&color=D9772E&logo=github&logoColor=white"> |
 | [**awesome-mistral-vibe-prompts**](https://github.com/kesslernity/awesome-mistral-vibe-prompts) | 49 prompts for Vibe Work, scheduled tasks and Chat | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-mistral-vibe-prompts?style=flat-square&label=&color=D9772E&logo=github&logoColor=white"> |
 
 Alongside them, [**excom-office-vibe**](https://github.com/kesslernity/excom-office-vibe) is one free skill rather than a library: it turns committee documents into a decision-ready executive brief, and it drafts for a human rather than approving anything. Free to use commercially, not open source, and you cannot sell it on.
@@ -73,11 +73,12 @@ Alongside them, [**excom-office-vibe**](https://github.com/kesslernity/excom-off
 |---|---|---|
 | [**awesome-aws-quick-skills**](https://github.com/kesslernity/awesome-aws-quick-skills) | 130+ ready-made skills in 29 areas of work, as zip files to upload on the Skills tab of AWS Quick. The skills are new: two of them have been tried in AWS Quick so far | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-aws-quick-skills?style=flat-square&label=&color=0F766E&logo=github&logoColor=white"> |
 
-## Copilot and Mistral Vibe together
+## Across vendors
 
 | Repository | What it is | |
 |---|---|---|
 | [**agent-desks**](https://github.com/kesslernity/agent-desks) | Nine desks. Each one is a role, the skills it uses on Copilot or on Mistral Vibe, and a page naming what a person has to sign. The build fails on a pack that names a skill missing from the Copilot skills library or the Mistral Vibe one, or names nothing it refuses to decide | <img alt="" src="https://img.shields.io/github/stars/kesslernity/agent-desks?style=flat-square&label=&color=2563EB&logo=github&logoColor=white"> |
+| [**microsoft-copilot-pricing-changelog**](https://github.com/kesslernity/microsoft-copilot-pricing-changelog) | What changed in Microsoft Copilot pricing, and when. Dated, sourced, machine-diffed release by release | <img alt="" src="https://img.shields.io/github/stars/kesslernity/microsoft-copilot-pricing-changelog?style=flat-square&label=&color=0F172A&logo=github&logoColor=white"> |
 
 ## The rule that caps all of it
 
