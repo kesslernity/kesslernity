@@ -7,7 +7,7 @@
   &nbsp;&bull;&nbsp;
   <a href="#mistral-vibe"><strong>Mistral Vibe libraries</strong></a>
   &nbsp;&bull;&nbsp;
-  <a href="#aws-quick"><strong>AWS Quick library</strong></a>
+  <a href="#aws-quick"><strong>AWS Quick libraries</strong></a>
   &nbsp;&bull;&nbsp;
   <a href="#across-vendors"><strong>Across vendors</strong></a>
   &nbsp;&bull;&nbsp;
@@ -72,6 +72,9 @@ Alongside them, [**excom-office-vibe**](https://github.com/kesslernity/excom-off
 | Repository | What it is | |
 |---|---|---|
 | [**awesome-aws-quick-skills**](https://github.com/kesslernity/awesome-aws-quick-skills) | 130+ ready-made skills in 29 areas of work, as zip files to upload on the Skills tab of AWS Quick. The skills are new: two of them have been tried in AWS Quick so far | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-aws-quick-skills?style=flat-square&label=&color=0F766E&logo=github&logoColor=white"> |
+| [**awesome-aws-quick-agents**](https://github.com/kesslernity/awesome-aws-quick-agents) | 101 agents to paste into AWS Quick, across 18 areas of work, with packs for EPC and energy and for investment banking | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-aws-quick-agents?style=flat-square&label=&color=0F766E&logo=github&logoColor=white"> |
+| [**awesome-aws-quick-prompts**](https://github.com/kesslernity/awesome-aws-quick-prompts) | 30 prompts for Chat, Research, Spaces and Quick Sight, and for building a flow. None of them sends or changes anything | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-aws-quick-prompts?style=flat-square&label=&color=0F766E&logo=github&logoColor=white"> |
+| [**awesome-aws-quick-flows**](https://github.com/kesslernity/awesome-aws-quick-flows) | 15 flows that Quick builds from a description you paste. 11 only read; the 4 that send a message or add a task stop and wait for your yes | <img alt="" src="https://img.shields.io/github/stars/kesslernity/awesome-aws-quick-flows?style=flat-square&label=&color=0F766E&logo=github&logoColor=white"> |
 
 ## Across vendors
 
@@ -90,4 +93,4 @@ Alongside them, [**excom-office-vibe**](https://github.com/kesslernity/excom-off
 
 Before I publish a listing I have three models from different labs attack it, and I make the call. They do not catch everything. What got through is written up rather than quietly edited, dated, with the fix: **[kesslernity.com/what-broke](https://www.kesslernity.com/what-broke?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=fail_line)**.
 
-<sub>Eleven of the twelve libraries above are CC BY-SA 4.0; awesome-copilot-cowork-bots is MIT. ExCom Office is free under a source-available licence that forbids resale. Not affiliated with, or endorsed by, Microsoft, Mistral AI or Amazon Web Services.</sub>
+<sub>Fourteen of the fifteen libraries above are CC BY-SA 4.0; awesome-copilot-cowork-bots is MIT. ExCom Office is free under a source-available licence that forbids resale. Not affiliated with, or endorsed by, Microsoft, Mistral AI or Amazon Web Services.</sub>
