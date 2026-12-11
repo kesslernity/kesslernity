@@ -9,7 +9,7 @@
   &nbsp;&bull;&nbsp;
   <a href="#aws-quick"><strong>AWS Quick library</strong></a>
   &nbsp;&bull;&nbsp;
-  <a href="#across-vendors"><strong>Copilot and Mistral Vibe together</strong></a>
+  <a href="#across-vendors"><strong>Across vendors</strong></a>
   &nbsp;&bull;&nbsp;
   <a href="#the-rule-that-caps-all-of-it"><strong>The rule that caps all of it</strong></a>
   &nbsp;&bull;&nbsp;
